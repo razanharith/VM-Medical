@@ -1,106 +1,106 @@
 year,method,venue,theme,category,code_status,code_url
 2026,ABE-Mamba,ESWA (Elsevier),Medical Image Segmentation,Few-shot Segmentation,none-found,
 2026,ACM-UNet,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,announced-not-released,https://github.com/zyklcode/ACM-UNet
-2026,ADAU-MambaBot,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,AFGP-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
+2026,ADAU-MambaBot,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,none-found,
+2026,AFGP-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,none-found,
 2026,ALR-Mamba,BSPC (Elsevier),Diagnostic and Prognostic Analysis,Prediction / MIL,none-found,
-2026,AML-Net,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,BAM-UNet,ESWA (Elsevier),Medical Image Segmentation,,none-found,
-2026,Brain-TM,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,,none-found,
-2026,CCD-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,CFMFormer,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
+2026,AML-Net,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,none-found,
+2026,BAM-UNet,ESWA (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2026,Brain-TM,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,Classification,none-found,
+2026,CCD-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2026,CFMFormer,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2026,CMS-UNet,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
-2026,Concentric Group Mamba,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,,none-found,
-2026,Cross-Mamba Fusion,ESWA (Elsevier),Generative and Inverse Problems,,none-found,
+2026,Concentric Group Mamba,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,Classification,none-found,
+2026,Cross-Mamba Fusion,ESWA (Elsevier),Generative and Inverse Problems,Image Fusion,none-found,
 2026,DB-MSMUNet,arXiv,Medical Image Segmentation,Segmentation - Hybrid,none-found,
-2026,DGSA-Net,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,DMS-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,DSNet-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,,public,https://github.com/11progress/DSNet-Mamba
-2026,Dual-Decoder Mamba GAN,Neurocomputing,Medical Image Segmentation,,none-found,
+2026,DGSA-Net,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2026,DMS-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,none-found,
+2026,DSNet-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,public,https://github.com/11progress/DSNet-Mamba
+2026,Dual-Decoder Mamba GAN,Neurocomputing,Medical Image Segmentation,Segmentation,none-found,
 2026,Edge-Prior Mamba,ESWA (Elsevier),Generative and Inverse Problems,Super-Resolution,none-found,
-2026,EF-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,EMRRG,MICCAI/LNCS (Springer),Other and Emerging Applications,,public,https://github.com/125zmz/EMRRG
-2026,FDPMambaFuse,Neural Networks,Generative and Inverse Problems,,announced-not-released,https://github.com/670768312/FDPMambaFuse
-2026,FermatSyn,MICCAI/LNCS (Springer),Generative and Inverse Problems,,public,https://github.com/exsinger-hub/FermatSyn
-2026,FMaMIL,Pattern Recognition,Medical Image Segmentation,,public,https://github.com/chenghangbei0702/FMaMIL
-2026,FreqMamba,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,Frequency-Aware Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,FWMamba-UNet,MICCAI/LNCS (Springer),Medical Image Segmentation,,public,https://github.com/unumbrela/FWMamba-UNet
-2026,Geo-Axial U-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,Geo-Mamba,Medical Image Analysis,Diagnostic and Prognostic Analysis,,public,https://github.com/acmlab/Geo-Mamba
-2026,GLC-MambaNet,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,,none-found,
+2026,EF-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,none-found,
+2026,EMRRG,MICCAI/LNCS (Springer),Other and Emerging Applications,Report Generation,public,https://github.com/125zmz/EMRRG
+2026,FDPMambaFuse,Neural Networks,Generative and Inverse Problems,Image Fusion,announced-not-released,https://github.com/670768312/FDPMambaFuse
+2026,FermatSyn,MICCAI/LNCS (Springer),Generative and Inverse Problems,Synthesis,public,https://github.com/exsinger-hub/FermatSyn
+2026,FMaMIL,Pattern Recognition,Medical Image Segmentation,Weakly-supervised Seg.,public,https://github.com/chenghangbei0702/FMaMIL
+2026,FreqMamba,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,none-found,
+2026,Frequency-Aware Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,none-found,
+2026,FWMamba-UNet,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/unumbrela/FWMamba-UNet
+2026,Geo-Axial U-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,none-found,
+2026,Geo-Mamba,Medical Image Analysis,Diagnostic and Prognostic Analysis,Classification,public,https://github.com/acmlab/Geo-Mamba
+2026,GLC-MambaNet,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,Classification,none-found,
 2026,GPSAFormer,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,public-mismatch,https://github.com/shandian9876/TransUNETR
-2026,HG-Mamba,Information Fusion (Elsevier),Medical Image Segmentation,,none-found,
-2026,HH-VSS Few-Shot,IEEE TCSS,Medical Image Segmentation,,none-found,
-2026,Hierarchical BCC Mamba,BSPC (Elsevier),Diagnostic and Prognostic Analysis,,none-found,
-2026,HRAM-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,Hybrid T-Mamba WSL,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,KG-CMI,IEEE TII,Other and Emerging Applications,,public,https://github.com/BioMedIA-repo/KG-CMI
+2026,HG-Mamba,Information Fusion (Elsevier),Medical Image Segmentation,Segmentation,none-found,
+2026,HH-VSS Few-Shot,IEEE TCSS,Medical Image Segmentation,Few-shot Segmentation,none-found,
+2026,Hierarchical BCC Mamba,BSPC (Elsevier),Diagnostic and Prognostic Analysis,Prediction,none-found,
+2026,HRAM-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,none-found,
+2026,Hybrid T-Mamba WSL,MICCAI/LNCS (Springer),Medical Image Segmentation,Weakly-supervised Seg.,none-found,
+2026,KG-CMI,IEEE TII,Other and Emerging Applications,Medical VQA,public,https://github.com/BioMedIA-repo/KG-CMI
 2026,Lightweight Dual-stream,EAAI (Elsevier),Diagnostic and Prognostic Analysis,Classification - Hybrid,none-found,
-2026,LiteBUS-SSM,SPIE,Medical Image Segmentation,,none-found,
-2026,M3amba,BSPC (Elsevier),Medical Image Segmentation,,none-found,
-2026,MA-Mamba,MICCAI/LNCS (Springer),Generative and Inverse Problems,,none-found,
-2026,Mamba Anisotropic Diffusion,MICCAI/LNCS (Springer),Generative and Inverse Problems,,none-found,
+2026,LiteBUS-SSM,SPIE,Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2026,M3amba,BSPC (Elsevier),Medical Image Segmentation,Segmentation,none-found,
+2026,MA-Mamba,MICCAI/LNCS (Springer),Generative and Inverse Problems,Image Fusion,none-found,
+2026,Mamba Anisotropic Diffusion,MICCAI/LNCS (Springer),Generative and Inverse Problems,Denoising,none-found,
 2026,Mamba VesselNet++,ACM TOMM,Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/CC0117/MambaVesselNet
 2026,Mamba-Transformer,Multimedia Systems (Springer),Other and Emerging Applications,Report Generation,none-found,
-2026,MASM-Net,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
+2026,MASM-Net,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,none-found,
 2026,MCF-Net,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
-2026,MCF-UNet,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
+2026,MCF-UNet,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2026,MCM-UNet,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
-2026,MDCM-Net,MICCAI/LNCS (Springer),Other and Emerging Applications,,none-found,
+2026,MDCM-Net,MICCAI/LNCS (Springer),Other and Emerging Applications,Surgical Video,none-found,
 2026,MedMamba,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
-2026,MERIT,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,,none-found,
-2026,MFANet,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,MFD Mamba-Transformer,IEEE TAI,Medical Image Segmentation,,none-found,
-2026,MFS-MUnet,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,MFTMamba-UNet,BSPC (Elsevier),Medical Image Segmentation,,none-found,
+2026,MERIT,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,Prediction,none-found,
+2026,MFANet,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2026,MFD Mamba-Transformer,IEEE TAI,Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2026,MFS-MUnet,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2026,MFTMamba-UNet,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2026,MNSG-Net,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/ViolentLittleHead/MNSG-Net
 2026,MS-MambaNet,BSPC (Elsevier),Diagnostic and Prognostic Analysis,Classification - Hybrid,none-found,
 2026,MS-UMamba,CCIS (Springer),Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2026,MsC2A-VMUnet,Multimedia Systems (Springer),Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/wu501-CPU/MsC2A-VMUnet
 2026,MSM-Diff,EAAI (Elsevier),Medical Image Segmentation,Segmentation - Diffusion,none-found,
 2026,MSSMamba,Pattern Analysis and Applications (Springer),Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/JSJ515-Group/MSSMamba
-2026,Multi-Freq Conv-Mamba,EAAI (Elsevier),Medical Image Segmentation,,none-found,
-2026,MVE-Mamba,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,,none-found,
+2026,Multi-Freq Conv-Mamba,EAAI (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2026,MVE-Mamba,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,Classification,none-found,
 2026,MVM-UNet,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,public-probable,https://github.com/LIXUEGUANG002/MVM-UNet
-2026,N6-TreeMamba,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,,none-found,
-2026,NexMamba,BSPC (Elsevier),Medical Image Segmentation,,public,https://github.com/JSJ515-Group/NexMamba
-2026,OCS-MAMBA,MICCAI/LNCS (Springer),Other and Emerging Applications,,none-found,
+2026,N6-TreeMamba,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,Prediction,none-found,
+2026,NexMamba,BSPC (Elsevier),Medical Image Segmentation,Segmentation,public,https://github.com/JSJ515-Group/NexMamba
+2026,OCS-MAMBA,MICCAI/LNCS (Springer),Other and Emerging Applications,Surgical Video,none-found,
 2026,REFORMamba-Unet,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
-2026,SAM-GPT,IJCAI,Medical Image Segmentation,,none-found,
-2026,SAMba-UNet,ICIP (IEEE),Medical Image Segmentation,,public,https://github.com/CodeHarcourt/SAMba-UNet
+2026,SAM-GPT,IJCAI,Medical Image Segmentation,Segmentation,none-found,
+2026,SAMba-UNet,ICIP (IEEE),Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/CodeHarcourt/SAMba-UNet
 2026,SCM-UNet,Digital Signal Proc.,Medical Image Segmentation,Segmentation - Pure,none-found,
 2026,SegEO Mamba,Machine Vision and Applications (Springer),Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/ZeKey780/SegEO
 2026,SegMamba-V2,IEEE TMI,Medical Image Segmentation,Segmentation - Hybrid,public-probable,https://github.com/ge-xing/SegMamba
-2026,SFMU,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,SGS-Mamba,IEEE TRPMS,Medical Image Segmentation,,public,https://github.com/Shelshan/SGS-Mamba
+2026,SFMU,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2026,SGS-Mamba,IEEE TRPMS,Medical Image Segmentation,Segmentation,public,https://github.com/Shelshan/SGS-Mamba
 2026,SliceMamba,IEEE JBHI,Medical Image Segmentation,Segmentation - Pure,none-found,
-2026,Sparse CT Interpolation,BSPC (Elsevier),Generative and Inverse Problems,,none-found,
-2026,SPHARM-Mamba,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,,public,https://github.com/Shape-Lab/SPHARM-Mamba
+2026,Sparse CT Interpolation,BSPC (Elsevier),Generative and Inverse Problems,Reconstruction,none-found,
+2026,SPHARM-Mamba,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,Prediction,public,https://github.com/Shape-Lab/SPHARM-Mamba
 2026,SPMamba,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2026,SPOT-Net,BHI (IEEE),Medical Image Segmentation,Segmentation - Pure,public,https://github.com/razanharith/SPOT-Net
-2026,SRMA-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,,public,https://github.com/JunZengz/SRMA-Mamba
-2026,SSM-DTNet,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
+2026,SRMA-Mamba,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,public,https://github.com/JunZengz/SRMA-Mamba
+2026,SSM-DTNet,MICCAI/LNCS (Springer),Medical Image Segmentation,Semi-supervised Seg.,none-found,
 2026,Switch-UMamba,Medical Image Analysis,Medical Image Segmentation,Segmentation - Hybrid,announced-not-released,https://github.com/Maqkccx/Switch-UMamba
-2026,Symmetry-Scan Mamba,Pattern Recognition,Medical Image Segmentation,,none-found,
-2026,SynMamba,MICCAI/LNCS (Springer),Medical Image Segmentation,,announced-not-released,https://github.com/qdd755/SynMamba
-2026,TexFM-Net,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,TGMamba,BSPC (Elsevier),Generative and Inverse Problems,,none-found,
-2026,TriMamba-UNet,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,TvaraNet,IJCAI,Medical Image Segmentation,,none-found,
+2026,Symmetry-Scan Mamba,Pattern Recognition,Medical Image Segmentation,Segmentation,none-found,
+2026,SynMamba,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,announced-not-released,https://github.com/qdd755/SynMamba
+2026,TexFM-Net,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation,none-found,
+2026,TGMamba,BSPC (Elsevier),Generative and Inverse Problems,Denoising,none-found,
+2026,TriMamba-UNet,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2026,TvaraNet,IJCAI,Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2026,UCA-Net,IEEE JBHI,Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/razanharith/UCA-MNet
 2026,UlikeMamba,Pattern Recognition,Medical Image Segmentation,Segmentation - Pure,none-found,
-2026,UMC-FM,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
+2026,UMC-FM,MICCAI/LNCS (Springer),Medical Image Segmentation,Semi-supervised Seg.,none-found,
 2026,UNet-SAMLA,Scientific Reports (Nature),Medical Image Segmentation,Segmentation - Pure,none-found,
-2026,USRMamba,IEEE JBHI,Generative and Inverse Problems,,none-found,
-2026,VGM-UNet,Neural Networks,Medical Image Segmentation,,none-found,
-2026,Visual-Tabular Mamba,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,,none-found,
-2026,VM-MCA Net,Pattern Recognition,Medical Image Segmentation,,none-found,
-2026,VM-NeXT UNet,MICCAI/LNCS (Springer),Medical Image Segmentation,,none-found,
-2026,VMAT Dose Mamba,IEEE TRPMS,Generative and Inverse Problems,,none-found,
-2026,Wavelet SF-Mamba,IEEE JBHI,Medical Image Segmentation,,none-found,
-2026,wBCAM,MICCAI/LNCS (Springer),Generative and Inverse Problems,,none-found,
-2026,WMFU-Net,BSPC (Elsevier),Medical Image Segmentation,,none-found,
+2026,USRMamba,IEEE JBHI,Generative and Inverse Problems,Super-Resolution,none-found,
+2026,VGM-UNet,Neural Networks,Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2026,Visual-Tabular Mamba,MICCAI/LNCS (Springer),Diagnostic and Prognostic Analysis,Multi-Modal Understanding,none-found,
+2026,VM-MCA Net,Pattern Recognition,Medical Image Segmentation,Segmentation,none-found,
+2026,VM-NeXT UNet,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2026,VMAT Dose Mamba,IEEE TRPMS,Generative and Inverse Problems,Synthesis,none-found,
+2026,Wavelet SF-Mamba,IEEE JBHI,Medical Image Segmentation,Segmentation,none-found,
+2026,wBCAM,MICCAI/LNCS (Springer),Generative and Inverse Problems,Reconstruction,none-found,
+2026,WMFU-Net,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2025,2DMamba,CVPR (IEEE),Diagnostic and Prognostic Analysis,Classification / MIL,public,https://github.com/AtlasAnalyticsLab/2DMamba
 2025,Accurate 3D Segmentation,IEEE ISBI,Medical Image Segmentation,Segmentation - Hybrid,public-probable,https://github.com/LucaLumetti/TamingMambas
 2025,CAMS,WACV (IEEE),Medical Image Segmentation,Segmentation - Pure,public,https://github.com/kabbas570/CAMS-Net
@@ -134,7 +134,7 @@ year,method,venue,theme,category,code_status,code_url
 2025,MSM-UNet,ESWA (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2025,MSV-Mamba,IEEE TCSS,Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2025,MTTM,ICASSP (IEEE),Diagnostic and Prognostic Analysis,Classification - Hybrid,none-found,
-2025,nnMamba,ISBI (IEEE),Diagnostic and Prognostic Analysis,Multi-Task Learning,public,https://github.com/lhaof/nnMamba
+2025,nnMamba,ISBI (IEEE),Diagnostic and Prognostic Analysis,Cross-Task Architecture,public,https://github.com/lhaof/nnMamba
 2025,PUNet,Scientific Reports (Nature),Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2025,SFMa-Unet,ICASSP (IEEE),Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/Chorda-agent/SFma-Unet
 2025,Shuffle-reshuffle Mamba,Neurocomputing (Elsevier),Diagnostic and Prognostic Analysis,Multi-Modal Fusion,none-found,
