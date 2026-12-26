@@ -71,7 +71,7 @@ year,method,venue,theme,category,code_status,code_url
 2026,SAMba-UNet,ICIP (IEEE),Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/CodeHarcourt/SAMba-UNet
 2026,SCM-UNet,Digital Signal Proc.,Medical Image Segmentation,Segmentation - Pure,none-found,
 2026,SegEO Mamba,Machine Vision and Applications (Springer),Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/ZeKey780/SegEO
-2026,SegMamba-V2,IEEE TMI,Medical Image Segmentation,Segmentation - Hybrid,public-probable,https://github.com/ge-xing/SegMamba
+2026,SegMamba-V2,IEEE TMI,Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/ge-xing/SegMamba-V2
 2026,SFMU,MICCAI/LNCS (Springer),Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2026,SGS-Mamba,IEEE TRPMS,Medical Image Segmentation,Segmentation,public,https://github.com/Shelshan/SGS-Mamba
 2026,SliceMamba,IEEE JBHI,Medical Image Segmentation,Segmentation - Pure,none-found,
@@ -136,10 +136,10 @@ year,method,venue,theme,category,code_status,code_url
 2025,MTTM,ICASSP (IEEE),Diagnostic and Prognostic Analysis,Classification - Hybrid,none-found,
 2025,nnMamba,ISBI (IEEE),Diagnostic and Prognostic Analysis,Cross-Task Architecture,public,https://github.com/lhaof/nnMamba
 2025,PUNet,Scientific Reports (Nature),Medical Image Segmentation,Segmentation - Hybrid,none-found,
+2025,Selective Fusion Mamba,ESWA (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2025,SFMa-Unet,ICASSP (IEEE),Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/Chorda-agent/SFma-Unet
 2025,Shuffle-reshuffle Mamba,Neurocomputing (Elsevier),Diagnostic and Prognostic Analysis,Multi-Modal Fusion,none-found,
 2025,SK-VM++,BSPC (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
-2025,SMFMamba,ESWA (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,none-found,
 2025,SSR-Mam2MIL,BSPC (Elsevier),Diagnostic and Prognostic Analysis,Classification / MIL,none-found,
 2025,Super-Res Mamba,Pat. Rec. Lett. (Elsevier),Generative and Inverse Problems,Super-Resolution,none-found,
 2025,Taming Mambas,IEEE Access,Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/LucaLumetti/TamingMambas
@@ -170,7 +170,6 @@ year,method,venue,theme,category,code_status,code_url
 2024,SurvMamba,arXiv,Diagnostic and Prognostic Analysis,Multi-Modal Understanding,none-found,
 2024,Swin-UMamba,MICCAI (Springer),Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/JiarunLiu/Swin-UMamba
 2024,T-Mamba,arXiv,Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/isbrycee/T-Mamba
-2024,TM-UNet,arXiv,Medical Image Segmentation,Segmentation - Pure,none-found,
 2024,U-Mamba,arXiv,Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/bowang-lab/U-Mamba
 2024,UltraLight VM-UNet,Patterns (Elsevier),Medical Image Segmentation,Segmentation - Hybrid,public,https://github.com/wurenkai/UltraLight-VM-UNet
 2024,ViM-UNet,MIDL,Medical Image Segmentation,Segmentation - Pure,public,https://github.com/constantinpape/torch-em

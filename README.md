@@ -2,15 +2,15 @@
 
 ### Vision Mamba Architectures for Medical Image Analysis
 
-![methods](https://img.shields.io/badge/methods-182-1f6feb) ![datasets](https://img.shields.io/badge/datasets-29-1f6feb) ![with code](https://img.shields.io/badge/with%20code-62%20of%20182-2da44e) ![window](https://img.shields.io/badge/window-Jan%202024%20to%208%20Dec%202026-8250df)
+![methods](https://img.shields.io/badge/methods-181-1f6feb) ![datasets](https://img.shields.io/badge/datasets-29-1f6feb) ![with code](https://img.shields.io/badge/with%20code-62%20of%20181-2da44e) ![window](https://img.shields.io/badge/window-Jan%202024%20to%20Dec%202026-8250df)
 
-Companion repository for our survey of medical Vision Mamba. It catalogues **182 architectures** and **29 benchmark datasets**, found through a systematic search of five databases (IEEE Xplore, PubMed, Scopus, the ACM Digital Library and arXiv) from January 2024 to 8 December 2026.
+Companion repository for our survey of medical Vision Mamba. It catalogues **181 architectures** and **29 benchmark datasets**, found through a systematic search of five databases (IEEE Xplore, PubMed, Scopus, the ACM Digital Library and arXiv) from January 2024 to December 2026.
 
-The survey organizes the field by **how each model flattens a non-causal image into a 1D sequence**, not by clinical task. That ordering decision is what most separates one medical Vision Mamba from another, and Section 2 below is the short version of it.
+The survey pairs a task-by-task review with a comparison of **how each model flattens a non-causal image into a 1D sequence**. That ordering decision is what most separates one medical Vision Mamba from another, and Section 1 below is the short version of it.
 
 Companion repositories: [Concept-Based-Explanation](https://github.com/razanharith/Concept-Based-Explanation) | [efficient-medseg](https://github.com/razanharith/efficient-medseg)
 
-Last updated: 16 December 2026
+Last updated: 26 December 2026
 
 ---
 
@@ -33,11 +33,11 @@ Six families, compared on the four properties that matter clinically: whether vo
 |---|---|---|---|---|---|
 | **Unidirectional** | Mamba (raster baseline) | 1 | Broken along one axis | None | Causal in a non-causal domain; half the context unreachable |
 | **Bidirectional** | Vim, ABE-Mamba | 2 | Broken along one axis | None | Fixes causality but not the flattening order |
-| **Cross-directional** | VMamba, VM-UNet, VM-UNet-V2, TM-UNet, SliceMamba | 4 | Full within the plane | None | No notion of depth; four passes per block |
+| **Cross-directional** | VMamba, VM-UNet, VM-UNet-V2, SliceMamba | 4 | Full within the plane | None | No notion of depth; four passes per block |
 | **Volumetric, directional** | SegMamba | 3 | Planar plus inter-slice | Slice adjacency only | Depth treated as a correction to an in-plane order |
-| **Volumetric, planar** | SegMamba-V2, MobileViM | 3 | All three anatomical planes | Clinical viewing axes | One pass per orientation on the full volume |
-| **Space-filling** | ZigMa, SAM-GPT, SFMU, FermatSyn | 1 | Preserved by construction | None | Blind to content; locality is geometric, not anatomical |
-| **Content-adaptive and structure-derived** | Switch-UMamba, TGMamba, MamMIL, N6-TreeMamba, Geo-Axial U-Mamba, Geo-Mamba | 1 to 2 | Derived from the data | Highest of the six | Order is learned or graph-derived, never from segmented anatomy |
+| **Volumetric, planar** | SegMamba-V2 | 3 | All three anatomical planes | Clinical viewing axes | Three passes over the full volume along axes fixed in advance |
+| **Space-filling** | ZigMa, SAM-GPT, SFMU, FermatSyn | 1 to 2 | Preserved by construction | None | Blind to content; locality is geometric, not anatomical |
+| **Content-adaptive and structure-derived** | Switch-UMamba, TGMamba, MamMIL, N6-TreeMamba, Geo-Axial U-Mamba, Geo-Mamba | Variable | Derived from the data | Highest of the six | Order is learned or graph-derived, never from segmented anatomy |
 
 Read across the six, the field has improved how faithfully a *fixed geometric* pattern is traversed. Only the last family derives the order from the data, and no method yet derives it from segmented anatomy. That gap is the survey's main open problem.
 
@@ -47,16 +47,16 @@ Read across the six, the field has improved how faithfully a *fixed geometric* p
 
 | Year | Works | Release code | Rate |
 |---|---|---|---|
-| 2024 | 32 | 22 | 69% |
+| 2024 | 31 | 22 | 71% |
 | 2025 | 48 | 18 | 38% |
 | 2026 | 102 | 22 | 22% |
-| **Total** | **182** | **62** | **34.1%** |
+| **Total** | **181** | **62** | **34.3%** |
 
 Code availability was checked by opening each advertised repository and confirming that it still serves code rather than a placeholder (December 2026). Four repositories resolve but hold no code, and one has since been withdrawn; they are marked **Announced** and **Withdrawn** below rather than counted as releases. A green **Yes** links to the repository.
 
 | Theme | Works |
 |---|---|
-| Medical Image Segmentation | 128 |
+| Medical Image Segmentation | 127 |
 | Diagnostic and Prognostic Analysis | 28 |
 | Generative and Inverse Problems | 20 |
 | Emerging and Other Applications | 6 |
@@ -77,7 +77,7 @@ The 29 datasets the surveyed works evaluate on, grouped by the year each entered
 | 2026 | BCS Liver | Segmentation | Liver |
 | 2026 | DRIVE / STARE | Segmentation | Retinal |
 | 2026 | TCGA-BRCA | Prediction | Breast |
-| 2026 | IU X-Ray | Report generation / classification | Heart, lung |
+| 2026 | IU X-Ray | Report generation | Heart, lung |
 | 2026 | ISIC / PH2 skin lesions | Segmentation / classification | Skin |
 | 2026 | Lung Tumor | Segmentation | Lung |
 | 2025 | Synapse | Segmentation | Abdomen |
@@ -97,17 +97,17 @@ The 29 datasets the surveyed works evaluate on, grouped by the year each entered
 | Prior | Spine-Generic | Segmentation | Spinal cord |
 | Prior | LiTS | Segmentation | Liver |
 | Prior | GlaS | Segmentation | Gland |
-| Prior | NIH ChestX-ray | Classification | Lungs |
+| Prior | NIH ChestX-ray14 | Classification | Lungs |
 
 ---
 
 ## 4. Surveyed methods
 
-All 182 works, grouped by theme and sorted newest first. The machine-readable version is in [`data/methods.csv`](data/methods.csv).
+All 181 works, grouped by theme and sorted newest first. The machine-readable version is in [`data/methods.csv`](data/methods.csv).
 
 ### Medical Image Segmentation
 
-*128 methods*
+*127 methods*
 
 | Year | Method | Venue | Category | Code |
 |---|---|---|---|---|
@@ -161,7 +161,7 @@ All 182 works, grouped by theme and sorted newest first. The machine-readable ve
 | 2026 | SAMba-UNet | ICIP (IEEE) | Segmentation - Hybrid | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/CodeHarcourt/SAMba-UNet) |
 | 2026 | SCM-UNet | Digital Signal Proc. | Segmentation - Pure | ![No](https://img.shields.io/badge/No-red?style=flat-square) |
 | 2026 | SegEO Mamba | Machine Vision and Applications (Springer) | Segmentation - Hybrid | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/ZeKey780/SegEO) |
-| 2026 | SegMamba-V2 | IEEE TMI | Segmentation - Hybrid | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/ge-xing/SegMamba) |
+| 2026 | SegMamba-V2 | IEEE TMI | Segmentation - Hybrid | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/ge-xing/SegMamba-V2) |
 | 2026 | SFMU | MICCAI/LNCS (Springer) | Segmentation - Hybrid | ![No](https://img.shields.io/badge/No-red?style=flat-square) |
 | 2026 | SGS-Mamba | IEEE TRPMS | Segmentation | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/Shelshan/SGS-Mamba) |
 | 2026 | SliceMamba | IEEE JBHI | Segmentation - Pure | ![No](https://img.shields.io/badge/No-red?style=flat-square) |
@@ -210,9 +210,9 @@ All 182 works, grouped by theme and sorted newest first. The machine-readable ve
 | 2025 | MSM-UNet | ESWA (Elsevier) | Segmentation - Hybrid | ![No](https://img.shields.io/badge/No-red?style=flat-square) |
 | 2025 | MSV-Mamba | IEEE TCSS | Segmentation - Hybrid | ![No](https://img.shields.io/badge/No-red?style=flat-square) |
 | 2025 | PUNet | Scientific Reports (Nature) | Segmentation - Hybrid | ![No](https://img.shields.io/badge/No-red?style=flat-square) |
+| 2025 | Selective Fusion Mamba | ESWA (Elsevier) | Segmentation - Hybrid | ![No](https://img.shields.io/badge/No-red?style=flat-square) |
 | 2025 | SFMa-Unet | ICASSP (IEEE) | Segmentation - Hybrid | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/Chorda-agent/SFma-Unet) |
 | 2025 | SK-VM++ | BSPC (Elsevier) | Segmentation - Hybrid | ![No](https://img.shields.io/badge/No-red?style=flat-square) |
-| 2025 | SMFMamba | ESWA (Elsevier) | Segmentation - Hybrid | ![No](https://img.shields.io/badge/No-red?style=flat-square) |
 | 2025 | Taming Mambas | IEEE Access | Segmentation - Hybrid | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/LucaLumetti/TamingMambas) |
 | 2025 | TK-Mamba | arXiv | Segmentation - KAN/Text | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/yhy-whu/TK-Mamba) |
 | 2025 | UD-Mamba | arXiv | Segmentation - Hybrid | ![No](https://img.shields.io/badge/No-red?style=flat-square) |
@@ -230,7 +230,6 @@ All 182 works, grouped by theme and sorted newest first. The machine-readable ve
 | 2024 | Semi-Mamba-UNet | KBS (Elsevier) | Other Learning Types | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/ziyangwang007/Mamba-UNet) |
 | 2024 | Swin-UMamba | MICCAI (Springer) | Segmentation - Hybrid | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/JiarunLiu/Swin-UMamba) |
 | 2024 | T-Mamba | arXiv | Segmentation - Hybrid | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/isbrycee/T-Mamba) |
-| 2024 | TM-UNet | arXiv | Segmentation - Pure | ![No](https://img.shields.io/badge/No-red?style=flat-square) |
 | 2024 | U-Mamba | arXiv | Segmentation - Hybrid | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/bowang-lab/U-Mamba) |
 | 2024 | UltraLight VM-UNet | Patterns (Elsevier) | Segmentation - Hybrid | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/wurenkai/UltraLight-VM-UNet) |
 | 2024 | ViM-UNet | MIDL | Segmentation - Pure | [![Yes](https://img.shields.io/badge/Yes-brightgreen?style=flat-square)](https://github.com/constantinpape/torch-em) |
